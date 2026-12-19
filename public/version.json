@@ -1,7 +1,7 @@
 {
-  "versionCode": 17,
-  "versionName": "0.17",
-  "apk": "https://raw.githubusercontent.com/cristianandresojeda1984-max/clavija-descargas/main/public/clavija-0.17.apk",
-  "sha256": "2a085421018f0a8f0e83c11c6a880ad44f1fe5b5bb85e072d0c3e403fbd62adf",
-  "novedades": "Visor del archivo de la canción (Opciones > Ver archivo): copiar, editar a mano y pegar la corrección que te pasan."
+  "versionCode": 18,
+  "versionName": "0.18",
+  "apk": "https://raw.githubusercontent.com/cristianandresojeda1984-max/clavija-descargas/main/public/clavija-0.18.apk",
+  "sha256": "cd86a0ff4f42fb1677094d964cc0ad52eed9104ea90252ad0733c1536ad5eddf",
+  "novedades": "El visor del archivo viene en dos partes, cabecera y letra, cada una con Copiar todo. Arreglo: un renglón que empieza con «Solo», «Final», «Parte»… ya no se toma como título de sección."
 }
