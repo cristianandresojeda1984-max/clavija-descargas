@@ -1,6 +1,6 @@
 # Clavija — descargas
 
-Solo la app para instalar y la página del sitio https://clavija-cristian-ojeda.web.app
+Solo la app para instalar (el APK se baja desde acá, porque Firebase gratis no deja servirlo) y la página del sitio https://clavija-cristian-ojeda.web.app
 (Firebase Hosting, sitio `clavija-cristian-ojeda` dentro del proyecto `anotador-cristian-2026-d776a`).
 Acá no va el código ni la clave de firma, ni ninguna letra de canciones.
 
