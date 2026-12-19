@@ -1,7 +1,7 @@
 {
-  "versionCode": 16,
-  "versionName": "0.16",
-  "apk": "https://raw.githubusercontent.com/cristianandresojeda1984-max/clavija-descargas/main/public/clavija-0.16.apk",
-  "sha256": "8d627c3c334211c4d631d4063a41a0895feedc2b137b94133458685b816f3024",
-  "novedades": "Correcciones sin letra (tempo, tiempos y acordes) que se aplican a tu canción guardada, y agregar o cambiar un acorde tocando el renglón."
+  "versionCode": 17,
+  "versionName": "0.17",
+  "apk": "https://raw.githubusercontent.com/cristianandresojeda1984-max/clavija-descargas/main/public/clavija-0.17.apk",
+  "sha256": "2a085421018f0a8f0e83c11c6a880ad44f1fe5b5bb85e072d0c3e403fbd62adf",
+  "novedades": "Visor del archivo de la canción (Opciones > Ver archivo): copiar, editar a mano y pegar la corrección que te pasan."
 }
