@@ -1,7 +1,7 @@
 {
-  "versionCode": 24,
-  "versionName": "0.24",
-  "apk": "https://raw.githubusercontent.com/cristianandresojeda1984-max/clavija-descargas/main/public/clavija-0.24.apk",
-  "sha256": "9e5b500f35fff97e85cfb62d07fdd2ebb3b7e4f1d68bb970f852ba920e6f0a59",
-  "novedades": "Piano y partituras (en Aprender y en Tocar): curso de piano de 10 lecciones que te escucha por el micrófono y espera cada nota, primero cada mano y después las dos; 11 lecciones para leer partituras; abrí partituras MusicXML y MIDI, que suenan en piano, guitarra o ukelele y se pueden tocar en el juego."
+  "versionCode": 25,
+  "versionName": "0.25",
+  "apk": "https://raw.githubusercontent.com/cristianandresojeda1984-max/clavija-descargas/main/public/clavija-0.25.apk",
+  "sha256": "2e54309ba92af5203d3e97de1930f480780e3386274056b6f3f218e7586d6b0e",
+  "novedades": "Clavija empieza preguntando qué querés practicar: guitarra, ukelele, piano o armónica, con las mismas cuatro secciones para todos y un solo Ajustes. Armónica con su curso y \"Reconocer mi armónica\". Aprender una partitura por partes, repetir acelerando y tocar con banda. Plan del día y tu progreso. En el Estudio: solo, lado, partituras como pista, exportar en estéreo y colaborar a distancia. Compartí la app, canciones, partituras y grabaciones."
 }
