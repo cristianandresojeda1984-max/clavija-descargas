@@ -1,7 +1,7 @@
 {
-  "versionCode": 20,
-  "versionName": "0.20",
-  "apk": "https://raw.githubusercontent.com/cristianandresojeda1984-max/clavija-descargas/main/public/clavija-0.20.apk",
-  "sha256": "f26ec2e2d4be96b8525ad728e85ff47993659ddc0c22c0319f73f9870ec4382f",
-  "novedades": "Al tocar, la canción sigue en orden: avanza de a un acorde después de oír el que va, sin adelantarse ni saltar a otra parte."
+  "versionCode": 21,
+  "versionName": "0.21",
+  "apk": "https://raw.githubusercontent.com/cristianandresojeda1984-max/clavija-descargas/main/public/clavija-0.21.apk",
+  "sha256": "1b1d2b86f2330fe15469ff4c010de7eb876c8f17b83f1c9072806b2c94caeba7",
+  "novedades": "Modo juego con tu guitarra (notas que bajan, el micrófono te dice si le pegaste y a tiempo), ritmos de folclore con bombo legüero en el karaoke y el Estudio, el F#7 y otras séptimas se reconocen con Formas fáciles, y el seguimiento ya no se adelanta."
 }
