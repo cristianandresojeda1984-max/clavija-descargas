@@ -1,7 +1,7 @@
 {
-  "versionCode": 19,
-  "versionName": "0.19",
-  "apk": "https://raw.githubusercontent.com/cristianandresojeda1984-max/clavija-descargas/main/public/clavija-0.19.apk",
-  "sha256": "8c6170fc24cbaad9357170aa2454713bb6838d48244287c2ac8179eeb817c843",
-  "novedades": "Botón «📄 Archivo» arriba en cada canción, con dos bloques: el original con Copiar todo y una caja para pegar la corrección y aplicarla. Opciones ordenadas por tema y sin Compartir."
+  "versionCode": 20,
+  "versionName": "0.20",
+  "apk": "https://raw.githubusercontent.com/cristianandresojeda1984-max/clavija-descargas/main/public/clavija-0.20.apk",
+  "sha256": "f26ec2e2d4be96b8525ad728e85ff47993659ddc0c22c0319f73f9870ec4382f",
+  "novedades": "Al tocar, la canción sigue en orden: avanza de a un acorde después de oír el que va, sin adelantarse ni saltar a otra parte."
 }
