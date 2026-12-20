@@ -1,7 +1,7 @@
 {
-  "versionCode": 22,
-  "versionName": "0.22",
-  "apk": "https://raw.githubusercontent.com/cristianandresojeda1984-max/clavija-descargas/main/public/clavija-0.22.apk",
-  "sha256": "478dee45123100244c7989fe92f80aefb99c2ccc4987b072a00573a1ee20c990",
-  "novedades": "Juego: números de traste mucho más grandes y con más contraste, color por cuerda y botón para elegir el tamaño."
+  "versionCode": 23,
+  "versionName": "0.23",
+  "apk": "https://raw.githubusercontent.com/cristianandresojeda1984-max/clavija-descargas/main/public/clavija-0.23.apk",
+  "sha256": "c2b46a31b92fc02bae4b9c2799cf2172a02c61a5ae8862cce3207dd3637537c9",
+  "novedades": "Ukelele: el juego dice ukelele, trae temas que entran en sus 4 cuerdas (Himno a la alegría, Oh! Susanna, Cuando los santos marchan, Para Elisa, Greensleeves, Romanza y más) y acordes Do, Lam, Fa y Sol; los riffs de guitarra se pasan al ukelele. Textos de toda la app según el instrumento."
 }
