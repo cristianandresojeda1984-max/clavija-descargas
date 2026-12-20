@@ -1,7 +1,7 @@
 {
-  "versionCode": 18,
-  "versionName": "0.18",
-  "apk": "https://raw.githubusercontent.com/cristianandresojeda1984-max/clavija-descargas/main/public/clavija-0.18.apk",
-  "sha256": "cd86a0ff4f42fb1677094d964cc0ad52eed9104ea90252ad0733c1536ad5eddf",
-  "novedades": "El visor del archivo viene en dos partes, cabecera y letra, cada una con Copiar todo. Arreglo: un renglón que empieza con «Solo», «Final», «Parte»… ya no se toma como título de sección."
+  "versionCode": 19,
+  "versionName": "0.19",
+  "apk": "https://raw.githubusercontent.com/cristianandresojeda1984-max/clavija-descargas/main/public/clavija-0.19.apk",
+  "sha256": "8c6170fc24cbaad9357170aa2454713bb6838d48244287c2ac8179eeb817c843",
+  "novedades": "Botón «📄 Archivo» arriba en cada canción, con dos bloques: el original con Copiar todo y una caja para pegar la corrección y aplicarla. Opciones ordenadas por tema y sin Compartir."
 }
