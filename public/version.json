@@ -1,7 +1,7 @@
 {
-  "versionCode": 23,
-  "versionName": "0.23",
-  "apk": "https://raw.githubusercontent.com/cristianandresojeda1984-max/clavija-descargas/main/public/clavija-0.23.apk",
-  "sha256": "2abbe292aefa4ca4626b9edafa1555eadd72065bf127d41b15c195d3b8adcaf2",
-  "novedades": "Ukelele: el juego dice ukelele, trae temas que entran en sus 4 cuerdas (Himno a la alegría, Oh! Susanna, Cuando los santos marchan, Para Elisa, Greensleeves, Romanza y más) y acordes Do, Lam, Fa y Sol; los riffs de guitarra se pasan al ukelele. Textos de toda la app según el instrumento. Afinación: solo la convencional (guitarra Mi Si Sol Re La Mi, ukelele Sol Do Mi La), sin otras opciones."
+  "versionCode": 24,
+  "versionName": "0.24",
+  "apk": "https://raw.githubusercontent.com/cristianandresojeda1984-max/clavija-descargas/main/public/clavija-0.24.apk",
+  "sha256": "9e5b500f35fff97e85cfb62d07fdd2ebb3b7e4f1d68bb970f852ba920e6f0a59",
+  "novedades": "Piano y partituras (en Aprender y en Tocar): curso de piano de 10 lecciones que te escucha por el micrófono y espera cada nota, primero cada mano y después las dos; 11 lecciones para leer partituras; abrí partituras MusicXML y MIDI, que suenan en piano, guitarra o ukelele y se pueden tocar en el juego."
 }
