@@ -1,7 +1,7 @@
 {
-  "versionCode": 28,
-  "versionName": "0.28",
-  "apk": "https://raw.githubusercontent.com/cristianandresojeda1984-max/clavija-descargas/main/public/clavija-0.28.apk",
-  "sha256": "43c0a1c1fb3d5c8bded7aeb19c087a6f6f299f33e9e3ec264fccfea09d815c2b",
-  "novedades": "🎄 Villancicos para aprender en todos los instrumentos, la letra debajo de las notas en las partituras, compartir cualquier partitura y el botón De costado arriba, siempre a la vista."
+  "versionCode": 29,
+  "versionName": "0.29",
+  "apk": "https://raw.githubusercontent.com/cristianandresojeda1984-max/clavija-descargas/main/public/clavija-0.29.apk",
+  "sha256": "a347cc6a61b989b00996f7ef9d87200105732bf459448601add5d636079d0413",
+  "novedades": "🎄 6 villancicos más (13 en total, con Arre borriquito, Los peces en el río y Campana sobre campana), ver las notas como tablatura en cada instrumento, el tamaño de los números del juego que ahora sí cambia, un aviso claro si el archivo es un PDF, canciones con acordes pegados de la web que ahora se leen bien y el acorde de «después» más grande."
 }
