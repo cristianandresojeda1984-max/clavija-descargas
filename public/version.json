@@ -1,7 +1,7 @@
 {
-  "versionCode": 26,
-  "versionName": "0.26",
-  "apk": "https://raw.githubusercontent.com/cristianandresojeda1984-max/clavija-descargas/main/public/clavija-0.26.apk",
-  "sha256": "6bf04047a11cfe0f7a864238bdd0915b4d5b14505c56cde117ec9dad9b65509e",
-  "novedades": "25 temas para aprender, ordenados por nivel (15 nuevos, todos libres: Martinillo, A la luz de la luna, Cascabeles, Greensleeves, la Canción de cuna de Brahms y más), con las dos manos. Y el piano de costado: la pantalla acostada, con las notas cayendo hacia las teclas mientras tocás tu piano, a tu ritmo o al ritmo con banda."
+  "versionCode": 27,
+  "versionName": "0.27",
+  "apk": "https://raw.githubusercontent.com/cristianandresojeda1984-max/clavija-descargas/main/public/clavija-0.27.apk",
+  "sha256": "5227f2792a457dfaa7c0699b568fddd0e9fdbc869010d1747bbc236eec51b8f1",
+  "novedades": "En el inicio: botón para buscar versión nueva (y ver cuál tenés) y otro para mandar una sugerencia, que le llega a Cristian sola, sin cuentas."
 }
