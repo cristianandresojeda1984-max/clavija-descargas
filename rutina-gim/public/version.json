@@ -1,7 +1,7 @@
 {
-  "versionCode": 1,
-  "versionName": "1.0",
-  "apk": "https://raw.githubusercontent.com/cristianandresojeda1984-max/clavija-descargas/main/rutina-gim/public/rutina-gim-1.0.apk",
-  "sha256": "9d54f2ac5922682154912687a038ebe65590d1ce853c98584011c584a05b4fec",
-  "novedades": "Primera versión de Rutina Gim."
+  "versionCode": 2,
+  "versionName": "1.1",
+  "apk": "https://raw.githubusercontent.com/cristianandresojeda1984-max/clavija-descargas/main/rutina-gim/public/rutina-gim-1.1.apk",
+  "sha256": "de397631e1bd585f7416c735bc8a3bd1c83e838077345dc2c41b71e3c7fd42d2",
+  "novedades": "Elegí los colores de la app en Yo > Colores (fondo oscuro, negro o claro, y 8 colores). Arreglada la barra de abajo."
 }
