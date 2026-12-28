@@ -1,7 +1,7 @@
 {
-  "versionCode": 2,
-  "versionName": "1.1",
-  "apk": "https://raw.githubusercontent.com/cristianandresojeda1984-max/clavija-descargas/main/rutina-gim/public/rutina-gim-1.1.apk",
-  "sha256": "de397631e1bd585f7416c735bc8a3bd1c83e838077345dc2c41b71e3c7fd42d2",
-  "novedades": "Elegí los colores de la app en Yo > Colores (fondo oscuro, negro o claro, y 8 colores). Arreglada la barra de abajo."
+  "versionCode": 3,
+  "versionName": "1.2",
+  "apk": "https://raw.githubusercontent.com/cristianandresojeda1984-max/clavija-descargas/main/rutina-gim/public/rutina-gim-1.2.apk",
+  "sha256": "a5aa80d92ba4cd896988ae754daa04f9c90d9b0cc0b85542b1d75456533c6247",
+  "novedades": "Cada día de la rutina tiene un interruptor \"Este día entreno\": apagado es descanso y no deja cargar ejercicios. Colores a elección en Yo > Colores."
 }
