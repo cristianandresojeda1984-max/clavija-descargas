@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex"><title>Panel del gimnasio · Rutina Gim</title>
+<meta name="theme-color" content="#0D141E">
+<link rel="icon" href="logo.png">
+<style>
+:root{--fondo:#0B1017;--sup:#121A25;--sup2:#1A2431;--linea:#243041;--txt:#F2F4F7;--txt2:#98A2B3;--txt3:#667085;
+--marca:#F1E230;--sobre:#14130A;--verde:#3DDC97;--amar:#FFC34D;--rojo:#FF6B6B;--gris:#8A94A6;--r:18px}
+*{box-sizing:border-box}html,body{margin:0;height:100%}
+body{font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--fondo);color:var(--txt);font-size:15px;-webkit-font-smoothing:antialiased}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer;border:0;background:none}
+.app{display:grid;grid-template-columns:248px 1fr;min-height:100%}
+aside{background:var(--sup);border-right:1px solid var(--linea);padding:22px 14px;display:flex;flex-direction:column;gap:4px;position:sticky;top:0;height:100vh}
+.marca{display:flex;align-items:center;gap:12px;padding:4px 8px 22px}
+.marca img{width:46px;height:46px;border-radius:13px;display:block}
+.marca b{display:block;font-size:17px}.marca span{font-size:12.5px;color:var(--txt2)}
+.nav{display:flex;align-items:center;gap:12px;padding:11px 12px;border-radius:12px;color:var(--txt2);font-weight:600;text-align:left;width:100%}
+.nav svg{width:20px;height:20px;flex:none}
+.nav:hover{background:var(--sup2);color:var(--txt)}
+.nav.on{background:color-mix(in srgb,var(--marca) 14%,transparent);color:var(--marca)}
+.nav .pronto{margin-left:auto;font-size:10.5px;font-weight:700;letter-spacing:.06em;color:var(--txt3);border:1px solid var(--linea);padding:2px 6px;border-radius:6px}
+.sep{height:1px;background:var(--linea);margin:12px 8px}
+.pie{margin-top:auto;font-size:12px;color:var(--txt3);padding:8px}
+main{padding:28px 34px 60px;max-width:1180px;width:100%}
+.cab{display:flex;align-items:flex-end;gap:16px;margin-bottom:22px;flex-wrap:wrap}
+.cab h1{margin:0;font-size:28px;letter-spacing:-.4px}.cab p{margin:4px 0 0;color:var(--txt2)}
+.cab .der{margin-left:auto;display:flex;gap:10px;flex-wrap:wrap}
+.btn{background:var(--marca);color:var(--sobre);font-weight:800;padding:11px 18px;border-radius:12px;display:inline-flex;align-items:center;gap:8px}
+.btn.sec{background:var(--sup2);color:var(--txt);font-weight:700}
+.btn.chico{padding:8px 13px;font-size:14px}
+.demo{display:flex;gap:10px;align-items:center;background:color-mix(in srgb,var(--marca) 9%,var(--sup));border:1px solid color-mix(in srgb,var(--marca) 30%,transparent);color:var(--txt2);padding:10px 14px;border-radius:12px;font-size:13.5px;margin-bottom:22px}
+.demo b{color:var(--marca)}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-bottom:18px}
+.k{background:var(--sup);border:1px solid var(--linea);border-radius:var(--r);padding:18px}
+.k small{display:block;color:var(--txt2);font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase}
+.k b{display:block;font-size:34px;letter-spacing:-.5px;margin-top:6px}
+.k span{font-size:13px;color:var(--txt3)}
+.grid2{display:grid;grid-template-columns:1.35fr 1fr;gap:14px}
+.card{background:var(--sup);border:1px solid var(--linea);border-radius:var(--r);padding:18px 20px}
+.card h3{margin:0 0 14px;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--txt2)}
+.barras{display:flex;align-items:flex-end;gap:10px;height:170px;padding-top:10px}
+.barra{flex:1;display:flex;flex-direction:column;align-items:center;gap:8px;height:100%;justify-content:flex-end}
+.barra i{display:block;width:100%;max-width:46px;border-radius:9px 9px 4px 4px;background:var(--sup2)}
+.barra.hoy i{background:var(--marca)}
+.barra em{font-style:normal;font-size:12px;color:var(--txt3)}.barra strong{font-size:13px}
+.lista{display:flex;flex-direction:column}
+.fila{display:flex;align-items:center;gap:12px;padding:11px 0;border-top:1px solid var(--linea)}
+.fila:first-child{border-top:0}
+.av{width:38px;height:38px;border-radius:50%;display:grid;place-items:center;font-weight:800;font-size:14px;flex:none;color:#0B1017}
+.fila .n{flex:1;min-width:0}.fila .n b{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.fila .n span{font-size:13px;color:var(--txt2)}
+.chip{display:inline-flex;align-items:center;gap:7px;padding:5px 11px;border-radius:999px;font-size:13px;font-weight:700;white-space:nowrap}
+.chip:before{content:"";width:8px;height:8px;border-radius:50%;background:currentColor}
+.e-activo{color:var(--verde);background:color-mix(in srgb,var(--verde) 14%,transparent)}
+.e-vence{color:var(--amar);background:color-mix(in srgb,var(--amar) 14%,transparent)}
+.e-vencido{color:var(--rojo);background:color-mix(in srgb,var(--rojo) 14%,transparent)}
+.e-susp{color:var(--gris);background:color-mix(in srgb,var(--gris) 16%,transparent)}
+.herr{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:14px}
+.buscar{flex:1;min-width:220px;background:var(--sup);border:1px solid var(--linea);border-radius:12px;padding:11px 14px;outline:none}
+.buscar:focus{border-color:var(--marca)}
+.filtro{background:var(--sup);border:1px solid var(--linea);border-radius:999px;padding:9px 14px;font-weight:600;color:var(--txt2)}
+.filtro.on{background:var(--marca);color:var(--sobre);border-color:var(--marca)}
+table{width:100%;border-collapse:collapse}
+th{text-align:left;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--txt3);font-weight:700;padding:10px 14px;border-bottom:1px solid var(--linea)}
+td{padding:12px 14px;border-bottom:1px solid var(--linea)}
+tr.s{cursor:pointer}tr.s:hover td{background:var(--sup2)}
+.tabla{background:var(--sup);border:1px solid var(--linea);border-radius:var(--r);overflow:hidden}
+.nom{display:flex;align-items:center;gap:12px}.nom b{display:block}.nom span{font-size:13px;color:var(--txt2)}
+.gris{color:var(--txt2)}
+.planes{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.plan b{display:block;font-size:18px;margin-bottom:4px}.plan p{color:var(--txt2);margin:0 0 14px;line-height:1.45}
+.plan .dias{display:flex;gap:6px;margin-bottom:16px}
+.plan .dias i{flex:1;height:30px;border-radius:8px;background:var(--sup2);display:grid;place-items:center;font-style:normal;font-size:12px;color:var(--txt3);font-weight:700}
+.plan .dias i.si{background:color-mix(in srgb,var(--marca) 18%,transparent);color:var(--marca)}
+label.l{display:block;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--txt2);font-weight:700;margin:16px 0 7px}
+.campo{width:100%;background:var(--sup2);border:1px solid var(--linea);border-radius:12px;padding:12px 14px;outline:none}
+.campo:focus{border-color:var(--marca)}
+textarea.campo{min-height:110px;resize:vertical}
+.aviso{padding:14px 0;border-top:1px solid var(--linea)}.aviso:first-child{border-top:0}
+.aviso b{display:block}.aviso p{margin:4px 0;color:var(--txt2);line-height:1.45}.aviso span{font-size:12.5px;color:var(--txt3)}
+.pronto-g{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.pr{position:relative}.pr .et{position:absolute;top:16px;right:16px;font-size:11px;font-weight:800;letter-spacing:.07em;color:var(--marca);border:1px solid color-mix(in srgb,var(--marca) 40%,transparent);padding:3px 8px;border-radius:7px}
+.pr .ic{width:44px;height:44px;border-radius:12px;background:var(--sup2);display:grid;place-items:center;margin-bottom:14px}
+.pr .ic svg{width:22px;height:22px;color:var(--marca)}
+.pr b{display:block;font-size:17px;margin-bottom:6px}.pr p{color:var(--txt2);margin:0;line-height:1.45}
+.marca-g{display:grid;grid-template-columns:1fr 330px;gap:22px;align-items:start}
+.colores{display:flex;gap:10px;flex-wrap:wrap}
+.col{width:38px;height:38px;border-radius:50%;border:3px solid transparent}
+.col.on{border-color:var(--txt)}
+/* Teléfono de muestra */
+.tel{width:300px;margin:0 auto;background:#05080C;border-radius:40px;padding:12px;border:1px solid var(--linea);box-shadow:0 30px 60px rgba(0,0,0,.45)}
+.pant{background:#0D1015;border-radius:30px;overflow:hidden;height:560px;position:relative;padding:34px 16px 0}
+.pant .tc{display:flex;align-items:flex-end;gap:10px;margin-bottom:14px}
+.pant .tc div{flex:1}.pant .tc small{color:#98A2B3;font-size:11px}.pant .tc b{display:block;font-size:20px}
+.pant .tc img{width:40px;height:40px;border-radius:11px}
+.cred{border-radius:20px;overflow:hidden;background:linear-gradient(135deg,#1A2434,#0D141E);box-shadow:0 18px 40px rgba(0,0,0,.5)}
+.cred .in{padding:16px}
+.cred .h{display:flex;align-items:center;gap:10px}
+.cred .h img{width:38px;height:38px;border-radius:10px}
+.cred .h b{display:block;font-size:15px}.cred .h span{font-size:11px;color:#97A3B6}
+.cred small{display:block;margin-top:16px;font-size:10px;letter-spacing:.09em;color:#97A3B6;font-weight:700}
+.cred .so{font-weight:800;font-size:15px}
+.cred .est{margin-top:14px;border-radius:14px;padding:11px 13px;display:flex;align-items:center;gap:11px;border:1px solid}
+.cred .est i{width:11px;height:11px;border-radius:50%;flex:none}
+.cred .est small{margin:0}
+.cred .est b{display:block;font-size:24px;line-height:1.1}
+.cred .franja{height:4px}
+.pant .tarj{background:#161B22;border-radius:16px;height:86px;margin-top:12px}
+.pant .nav2{position:absolute;left:0;right:0;bottom:0;height:54px;background:#161B22}
+/* Ficha lateral */
+.velo{position:fixed;inset:0;background:rgba(0,0,0,.55);opacity:0;pointer-events:none;transition:opacity .25s}
+.velo.on{opacity:1;pointer-events:auto}
+.ficha{position:fixed;top:0;right:0;bottom:0;width:min(440px,100%);background:var(--sup);border-left:1px solid var(--linea);transform:translateX(102%);transition:transform .32s cubic-bezier(.2,0,0,1);overflow:auto;padding:22px 24px 40px;z-index:5}
+.ficha.on{transform:none}
+.ficha .top{display:flex;align-items:center;gap:14px;margin-bottom:8px}
+.ficha .top .av{width:54px;height:54px;font-size:19px}
+.ficha .top b{display:block;font-size:20px}.ficha .top span{color:var(--txt2)}
+.cerrar{margin-left:auto;width:40px;height:40px;border-radius:50%;display:grid;place-items:center;color:var(--txt2)}
+.cerrar:hover{background:var(--sup2)}
+.estados{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.estados button{border:1px solid var(--linea);border-radius:12px;padding:12px;text-align:left;font-weight:700;display:flex;align-items:center;gap:9px}
+.estados button i{width:10px;height:10px;border-radius:50%}
+.estados button.on{border-color:currentColor;background:color-mix(in srgb,currentColor 12%,transparent)}
+.datos{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:6px}
+.datos div{background:var(--sup2);border-radius:12px;padding:11px 13px}.datos small{display:block;color:var(--txt3);font-size:12px}.datos b{font-size:15px}
+.toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,30px);background:var(--txt);color:#0B1017;font-weight:700;padding:12px 18px;border-radius:12px;opacity:0;transition:.25s;z-index:9;pointer-events:none}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+.solo-cel{display:none}
+@media (max-width:980px){.kpis{grid-template-columns:repeat(2,1fr)}.grid2,.marca-g{grid-template-columns:1fr}.planes,.pronto-g{grid-template-columns:1fr 1fr}}
+@media (max-width:760px){
+ .app{grid-template-columns:1fr}aside{display:none}
+ .solo-cel{display:flex}
+ .barra-cel{position:sticky;top:0;z-index:3;background:var(--sup);border-bottom:1px solid var(--linea);align-items:center;gap:10px;padding:12px 16px}
+ .barra-cel img{width:36px;height:36px;border-radius:10px}.barra-cel b{font-size:16px}
+ .tabs-cel{position:fixed;left:0;right:0;bottom:0;z-index:3;background:var(--sup);border-top:1px solid var(--linea);justify-content:space-around;padding:6px 4px calc(8px + env(safe-area-inset-bottom))}
+ .tabs-cel button{display:flex;flex-direction:column;align-items:center;gap:3px;font-size:11px;color:var(--txt3);font-weight:600;padding:6px 8px;border-radius:10px}
+ .tabs-cel button svg{width:21px;height:21px}.tabs-cel button.on{color:var(--marca)}
+ main{padding:20px 16px 96px}.cab h1{font-size:24px}
+ .planes,.pronto-g{grid-template-columns:1fr}
+ .k b{font-size:28px}
+ .col-plan,.col-visita{display:none}
+ td,th{padding:11px 10px}
+}
+</style></head>
+<body>
+<div class="app">
+<aside>
+  <div class="marca"><img src="logo.png" alt=""><div><b id="nomGym">S Gym</b><span>Panel del gimnasio</span></div></div>
+  <div id="navLat"></div>
+  <div class="pie">Rutina Gim · panel de demostración<br>Desarrollado por Cristian Ojeda</div>
+</aside>
+<div>
+  <div class="solo-cel barra-cel"><img src="logo.png" alt=""><b id="nomGymCel">S Gym</b><span class="gris" style="font-size:13px;margin-left:auto">Panel</span></div>
+  <main id="vista"></main>
+</div>
+</div>
+<div class="solo-cel tabs-cel" id="navCel"></div>
+<div class="velo" id="velo"></div>
+<div class="ficha" id="ficha"></div>
+<div class="toast" id="toast"></div>
+<script>
+const IC={
+ inicio:'<path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/>',
+ socios:'<circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.6-3.6 3.2-5.5 6.5-5.5s5.9 1.9 6.5 5.5"/><circle cx="17" cy="9" r="2.6"/><path d="M16.5 14.6c2.7.2 4.4 2 5 5.4"/>',
+ rutinas:'<rect x="2" y="9" width="3" height="6" rx="1"/><rect x="19" y="9" width="3" height="6" rx="1"/><rect x="5" y="6.5" width="3.5" height="11" rx="1"/><rect x="15.5" y="6.5" width="3.5" height="11" rx="1"/><path d="M8.5 12h7"/>',
+ avisos:'<path d="M4 10v4h3l6 4V6L7 10z"/><path d="M16.5 9a4 4 0 0 1 0 6M19 6.5a7.5 7.5 0 0 1 0 11"/>',
+ marca:'<circle cx="12" cy="12" r="9"/><circle cx="8.5" cy="10" r="1.3"/><circle cx="12" cy="7.6" r="1.3"/><circle cx="15.6" cy="10" r="1.3"/><path d="M12 21c-1.6-1.4-1.4-3.6.6-4.4 2-.8 4.6.2 6.2-1.6"/>',
+ msj:'<path d="M4 5h16v11H9l-5 4z"/>',
+ tienda:'<path d="M4 8h16l-1.3 11.2a1 1 0 0 1-1 .8H6.3a1 1 0 0 1-1-.8z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/>',
+ grupo:'<circle cx="12" cy="7.5" r="3"/><circle cx="5" cy="10" r="2.2"/><circle cx="19" cy="10" r="2.2"/><path d="M6.5 20c.4-3.4 2.6-5.3 5.5-5.3s5.1 1.9 5.5 5.3M1.8 18c.3-2 1.5-3.3 3.2-3.5M22.2 18c-.3-2-1.5-3.3-3.2-3.5"/>',
+ x:'<path d="M6 6l12 12M18 6L6 18"/>',mas:'<path d="M12 5v14M5 12h14"/>'
+};
+const svg=(k)=>`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">${IC[k]}</svg>`;
+const SECC=[['inicio','Inicio'],['socios','Socios'],['rutinas','Rutinas'],['avisos','Avisos'],['marca','Marca']];
+const PRONTO=[['msj','Mensajes'],['tienda','Tienda'],['grupo','Grupo']];
+const EST={activo:['Activo','e-activo','var(--verde)'],vence:['Por vencer','e-vence','var(--amar)'],vencido:['Vencido','e-vencido','var(--rojo)'],susp:['Suspendido','e-susp','var(--gris)']};
+const COLORES=['#F1E230','#C5F25E','#FF9F43','#5CC8FF','#B49CFF','#FF7EB6','#4FE3C1','#FF6B6B'];
+const PLANES=[{id:'fuerza',n:'Fuerza 3 días',d:'Básicos pesados: sentadilla, banca, peso muerto y remo.',dias:[1,3,5]},
+ {id:'hiper',n:'Hipertrofia 5 días',d:'Un grupo muscular por día, con volumen alto.',dias:[1,2,3,4,5]},
+ {id:'inicio',n:'Para arrancar',d:'Cuerpo completo con máquinas, para los que recién empiezan.',dias:[1,3,5]},
+ {id:'mujer',n:'Glúteos y piernas',d:'Tres días de tren inferior y uno de tren superior.',dias:[1,2,4,5]},
+ {id:'cardio',n:'Cardio y core',d:'Cinta, bici y abdominales, con intervalos.',dias:[2,4,6]},
+ {id:'mayores',n:'Movilidad +60',d:'Movilidad, equilibrio y fuerza suave.',dias:[1,3]}];
+const HOY=new Date();HOY.setHours(12,0,0,0);
+const dia=(n)=>{const d=new Date(HOY);d.setDate(d.getDate()+n);return d.toISOString().slice(0,10)};
+function demo(){
+ const s=[['Martín Gómez','hiper',24,1],['Lucía Fernández','mujer',18,0],['Diego Romero','fuerza',4,2],['Sofía Acosta','inicio',-6,9],['Juan Pablo Ruiz','hiper',11,0],
+ ['Camila Sosa','mujer',2,1],['Nicolás Díaz','fuerza',27,3],['Valentina Torres','cardio',15,1],['Federico Álvarez','hiper',-2,14],['Agustina Medina','inicio',6,2],
+ ['Gonzalo Herrera','fuerza',20,0],['Florencia Castro','mujer',9,4],['Ricardo Benítez','mayores',13,1],['Mariana Ríos','cardio',3,6],['Tomás Peralta','hiper',-12,30],
+ ['Julieta Ortiz','inicio',22,2],['Pablo Morales','fuerza',1,1],['Carla Domínguez','mujer',16,0],['Hernán Silva','mayores',8,5],['Rocío Navarro','cardio',25,3]];
+ const socios=s.map((x,i)=>({id:i+1,n:x[0],plan:x[1],vence:dia(x[2]),visita:dia(-x[3]),susp:false}));
+ socios[18].susp=true;
+ return {gym:'S Gym',color:'#F1E230',socios,avisos:[{t:'Feriado del 1° de enero',x:'El gimnasio va a estar cerrado el jueves 1°. El viernes 2 abrimos en el horario de siempre.',f:dia(-1)}],plantillaSel:{}};
+}
+let D;try{D=JSON.parse(localStorage.getItem('panelGym'))}catch(e){}
+if(!D||!D.socios)D=demo();
+const guardar=()=>localStorage.setItem('panelGym',JSON.stringify(D));
+function estadoDe(s){if(s.susp)return'susp';const d=(new Date(s.vence+'T12:00')-HOY)/864e5;return d<0?'vencido':d<=5?'vence':'activo'}
+const fecha=(iso)=>new Date(iso+'T12:00').toLocaleDateString('es-AR',{day:'numeric',month:'short'}).replace('.','');
+function relVisita(iso){const d=Math.round((HOY-new Date(iso+'T12:00'))/864e5);return d<=0?'Hoy':d==1?'Ayer':`Hace ${d} días`}
+function venceTxt(s){const d=Math.round((new Date(s.vence+'T12:00')-HOY)/864e5);return d<0?`Venció hace ${-d} ${-d==1?'día':'días'}`:d==0?'Vence hoy':`Vence en ${d} ${d==1?'día':'días'}`}
+const iniciales=(n)=>n.split(' ').filter(Boolean).slice(0,2).map(p=>p[0]).join('');
+const tonos=['#F1E230','#5CC8FF','#B49CFF','#FF9F43','#4FE3C1','#FF7EB6','#C5F25E'];
+const av=(s)=>`<div class="av" style="background:${tonos[s.id%tonos.length]}">${iniciales(s.n)}</div>`;
+const chip=(e)=>`<span class="chip ${EST[e][1]}">${EST[e][0]}</span>`;
+const planN=(id)=>(PLANES.find(p=>p.id==id)||{n:'Sin rutina'}).n;
+let sec='inicio',filtro='todos',busca='';
+function toast(t){const e=document.getElementById('toast');e.textContent=t;e.classList.add('on');clearTimeout(e._t);e._t=setTimeout(()=>e.classList.remove('on'),2200)}
+function aplicarMarca(){document.documentElement.style.setProperty('--marca',D.color);document.getElementById('nomGym').textContent=D.gym;document.getElementById('nomGymCel').textContent=D.gym;document.title=`Panel de ${D.gym} · Rutina Gim`}
+function nav(){
+ const lat=SECC.map(([k,n])=>`<button class="nav ${sec==k?'on':''}" onclick="ir('${k}')">${svg(k)}${n}</button>`).join('')+'<div class="sep"></div>'+
+  PRONTO.map(([k,n])=>`<button class="nav ${sec==k?'on':''}" onclick="ir('${k}')">${svg(k)}${n}<span class="pronto">PRONTO</span></button>`).join('');
+ document.getElementById('navLat').innerHTML=lat;
+ document.getElementById('navCel').innerHTML=SECC.map(([k,n])=>`<button class="${sec==k?'on':''}" onclick="ir('${k}')">${svg(k)}${n}</button>`).join('')+`<button class="${['msj','tienda','grupo'].includes(sec)?'on':''}" onclick="ir('msj')">${svg('grupo')}Pronto</button>`;
+}
+function ir(k){sec=k;nav();pintar();window.scrollTo(0,0)}
+const demoAviso=`<div class="demo"><b>Demo</b> Los socios y los datos son de ejemplo. Los cambios quedan guardados en esta computadora o teléfono.</div>`;
+function pintar(){const v=document.getElementById('vista');v.innerHTML=({inicio,socios,rutinas,avisos,marca,msj:pronto,tienda:pronto,grupo:pronto})[sec]()}
+function inicio(){
+ const c={activo:0,vence:0,vencido:0,susp:0};D.socios.forEach(s=>c[estadoDe(s)]++);
+ const semana=D.socios.filter(s=>(HOY-new Date(s.visita+'T12:00'))/864e5<7).length;
+ const asist=[38,44,31,47,40,22,9],nombres=['Lun','Mar','Mié','Jue','Vie','Sáb','Dom'],hoy=(HOY.getDay()+6)%7,mx=Math.max(...asist);
+ const proximos=D.socios.filter(s=>['vence','vencido'].includes(estadoDe(s))).sort((a,b)=>a.vence.localeCompare(b.vence));
+ return `<div class="cab"><div><h1>Hola, ${D.gym}</h1><p>${HOY.toLocaleDateString('es-AR',{weekday:'long',day:'numeric',month:'long'}).replace(/^./,m=>m.toUpperCase())}</p></div>
+ <div class="der"><button class="btn" onclick="nuevoSocio()">${svg('mas').replace('<svg','<svg width=18 height=18')}Nuevo socio</button></div></div>${demoAviso}
+ <div class="kpis"><div class="k"><small>Socios activos</small><b>${c.activo}</b><span>de ${D.socios.length} socios</span></div>
+ <div class="k"><small>Por vencer</small><b style="color:var(--amar)">${c.vence}</b><span>en los próximos 5 días</span></div>
+ <div class="k"><small>Vencidos</small><b style="color:var(--rojo)">${c.vencido}</b><span>no pueden entrar</span></div>
+ <div class="k"><small>Vinieron esta semana</small><b>${semana}</b><span>anotaron un entreno</span></div></div>
+ <div class="grid2"><div class="card"><h3>Entrenos por día, esta semana</h3><div class="barras">${asist.map((a,i)=>`<div class="barra ${i==hoy?'hoy':''}"><strong>${a}</strong><i style="height:${Math.round(a/mx*120)}px"></i><em>${nombres[i]}</em></div>`).join('')}</div></div>
+ <div class="card"><h3>Cuotas para renovar</h3><div class="lista">${proximos.length?proximos.map(s=>`<div class="fila" style="cursor:pointer" onclick="ficha(${s.id})">${av(s)}<div class="n"><b>${s.n}</b><span>${venceTxt(s)}</span></div>${chip(estadoDe(s))}</div>`).join(''):'<p class="gris">Nadie tiene la cuota por vencer.</p>'}</div></div></div>`;
+}
+function socios(){
+ const cnt={todos:D.socios.length};Object.keys(EST).forEach(k=>cnt[k]=D.socios.filter(s=>estadoDe(s)==k).length);
+ const l=D.socios.filter(s=>(filtro=='todos'||estadoDe(s)==filtro)&&s.n.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').includes(busca));
+ return `<div class="cab"><div><h1>Socios</h1><p>${D.socios.length} socios · tocá uno para ver su ficha y cambiar su estado</p></div><div class="der"><button class="btn" onclick="nuevoSocio()">${svg('mas').replace('<svg','<svg width=18 height=18')}Nuevo socio</button></div></div>
+ <div class="herr"><input class="buscar" placeholder="Buscar por nombre" value="${busca}" oninput="busca=this.value.toLowerCase().normalize('NFD').replace(/[\\u0300-\\u036f]/g,'');document.getElementById('tb').innerHTML=filasSocios()">
+ ${['todos',...Object.keys(EST)].map(k=>`<button class="filtro ${filtro==k?'on':''}" onclick="filtro='${k}';pintar()">${k=='todos'?'Todos':EST[k][0]} ${cnt[k]}</button>`).join('')}</div>
+ <div class="tabla"><table><thead><tr><th>Socio</th><th class="col-plan">Rutina</th><th class="col-visita">Último entreno</th><th>Estado</th></tr></thead><tbody id="tb">${filasSocios()}</tbody></table></div>`;
+}
+function filasSocios(){
+ const l=D.socios.filter(s=>(filtro=='todos'||estadoDe(s)==filtro)&&s.n.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').includes(busca));
+ if(!l.length)return `<tr><td colspan="4" class="gris" style="padding:26px">No hay socios que coincidan.</td></tr>`;
+ return l.map(s=>`<tr class="s" onclick="ficha(${s.id})"><td><div class="nom">${av(s)}<div><b>${s.n}</b><span>${venceTxt(s)}</span></div></div></td><td class="col-plan gris">${planN(s.plan)}</td><td class="col-visita gris">${relVisita(s.visita)}</td><td>${chip(estadoDe(s))}</td></tr>`).join('');
+}
+function ficha(id){
+ const s=D.socios.find(x=>x.id==id),e=estadoDe(s),f=document.getElementById('ficha');
+ f.innerHTML=`<div class="top">${av(s)}<div><b>${s.n}</b><span>Socio n.º ${String(1000+s.id)}</span></div><button class="cerrar" onclick="cerrarFicha()" aria-label="Cerrar">${svg('x').replace('<svg','<svg width=22 height=22')}</button></div>
+ <label class="l">Estado</label><div class="estados">${Object.keys(EST).map(k=>`<button class="${k==e?'on':''}" style="color:${EST[k][2]}" onclick="cambiarEstado(${s.id},'${k}')"><i style="background:${EST[k][2]}"></i>${EST[k][0]}</button>`).join('')}</div>
+ <div class="datos" style="margin-top:12px"><div><small>Cuota</small><b>${venceTxt(s)}</b></div><div><small>Último entreno</small><b>${relVisita(s.visita)}</b></div></div>
+ <div style="display:flex;gap:10px;margin-top:12px"><button class="btn chico" onclick="renovar(${s.id})">Renovar un mes</button></div>
+ <label class="l">Rutina</label><select class="campo" onchange="asignar(${s.id},this.value)">${PLANES.map(p=>`<option value="${p.id}" ${p.id==s.plan?'selected':''}>${p.n}</option>`).join('')}</select>
+ <label class="l">Así lo ve el socio en la app</label>${credencial(s)}`;
+ f.classList.add('on');document.getElementById('velo').classList.add('on');
+}
+function credencial(s){const e=estadoDe(s),c=EST[e][2];return `<div class="cred"><div class="in"><div class="h"><img src="logo.png" alt=""><div><b>${D.gym}</b><span>Credencial de socio</span></div></div>
+ <small>SOCIO</small><div class="so">${s?s.n:'Socio de '+D.gym}</div>
+ <div class="est" style="border-color:color-mix(in srgb,${c} 45%,transparent);background:color-mix(in srgb,${c} 14%,transparent)"><i style="background:${c}"></i><div><small style="color:${c}">ESTADO</small><b style="color:${c}">${EST[e][0]}</b></div></div></div><div class="franja" style="background:${D.color}"></div></div>`}
+function cerrarFicha(){document.getElementById('ficha').classList.remove('on');document.getElementById('velo').classList.remove('on')}
+document.getElementById('velo').onclick=cerrarFicha;document.addEventListener('keydown',e=>{if(e.key=='Escape')cerrarFicha()});
+function cambiarEstado(id,k){const s=D.socios.find(x=>x.id==id);s.susp=k=='susp';
+ if(k=='activo'&&estadoDe(s)!='activo'){s.vence=dia(30)} if(k=='vence'){s.vence=dia(3)} if(k=='vencido'){s.vence=dia(-1)}
+ guardar();ficha(id);pintar();toast(`${s.n.split(' ')[0]} ahora figura como ${EST[k][0].toLowerCase()}`)}
+function renovar(id){const s=D.socios.find(x=>x.id==id);const base=new Date(Math.max(new Date(s.vence+'T12:00'),HOY));base.setMonth(base.getMonth()+1);s.vence=base.toISOString().slice(0,10);s.susp=false;guardar();ficha(id);pintar();toast('Cuota renovada hasta el '+fecha(s.vence))}
+function asignar(id,p){const s=D.socios.find(x=>x.id==id);s.plan=p;guardar();pintar();toast('Rutina asignada: '+planN(p))}
+function nuevoSocio(){const n=prompt('Nombre y apellido del socio nuevo');if(!n||!n.trim())return;const id=Math.max(...D.socios.map(s=>s.id))+1;D.socios.unshift({id,n:n.trim(),plan:'inicio',vence:dia(30),visita:dia(0),susp:false});guardar();sec='socios';filtro='todos';nav();pintar();ficha(id);toast('Socio agregado')}
+function rutinas(){
+ return `<div class="cab"><div><h1>Rutinas</h1><p>Las rutinas del gimnasio. Cada socio la recibe en la app y anota ahí lo que hace.</p></div></div>
+ <div class="planes">${PLANES.map(p=>{const n=D.socios.filter(s=>s.plan==p.id).length;return `<div class="card plan"><b>${p.n}</b><p>${p.d}</p><div class="dias">${'LMMJVSD'.split('').map((d,i)=>`<i class="${p.dias.includes(i+1)?'si':''}">${d}</i>`).join('')}</div><span class="gris">${n} ${n==1?'socio':'socios'} con esta rutina</span></div>`}).join('')}</div>`;
+}
+function avisos(){
+ return `<div class="cab"><div><h1>Avisos</h1><p>Mensajes para todos los socios: feriados, horarios, novedades.</p></div></div>
+ <div class="grid2"><div class="card"><h3>Escribir un aviso</h3><label class="l" style="margin-top:0">Título</label><input id="avT" class="campo" placeholder="Ej.: Clase especial el sábado">
+ <label class="l">Mensaje</label><textarea id="avX" class="campo" placeholder="Lo que querés contarles a los socios"></textarea>
+ <div style="margin-top:14px;display:flex;gap:10px;align-items:center;flex-wrap:wrap"><button class="btn" onclick="mandarAviso()">Publicar el aviso</button><span class="gris" style="font-size:13px">En la versión final les llega a todos en la app.</span></div></div>
+ <div class="card"><h3>Avisos publicados</h3><div>${D.avisos.map(a=>`<div class="aviso"><b>${esc(a.t)}</b><p>${esc(a.x)}</p><span>${fecha(a.f)}</span></div>`).join('')||'<p class="gris">Todavía no hay avisos.</p>'}</div></div></div>`;
+}
+const esc=(t)=>t.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+function mandarAviso(){const t=document.getElementById('avT').value.trim(),x=document.getElementById('avX').value.trim();if(!t||!x){toast('Completá el título y el mensaje');return}D.avisos.unshift({t,x,f:dia(0)});guardar();pintar();toast('Aviso publicado')}
+function marca(){
+ return `<div class="cab"><div><h1>Marca</h1><p>El nombre y el color del gimnasio, como aparecen en la app de los socios.</p></div></div>
+ <div class="marca-g"><div class="card"><h3>Datos del gimnasio</h3>
+ <label class="l" style="margin-top:0">Nombre</label><input class="campo" value="${esc(D.gym)}" oninput="D.gym=this.value||'Mi gimnasio';guardar();aplicarMarca();document.getElementById('telP').innerHTML=telefono()">
+ <label class="l">Color</label><div class="colores">${COLORES.map(c=>`<button class="col ${c==D.color?'on':''}" style="background:${c}" onclick="D.color='${c}';guardar();aplicarMarca();pintar()" aria-label="Color ${c}"></button>`).join('')}</div>
+ <label class="l">Logo</label><div style="display:flex;align-items:center;gap:14px"><img src="logo.png" alt="" style="width:72px;height:72px;border-radius:18px"><span class="gris">Va en el ícono de la app, en la presentación al abrirla, en el rincón de cada pantalla y en la credencial del socio.</span></div>
+ <div style="margin-top:22px"><button class="btn sec chico" onclick="if(confirm('¿Volver a los datos de ejemplo?')){localStorage.removeItem('panelGym');D=demo();aplicarMarca();nav();pintar();toast('Datos de ejemplo restablecidos')}">Volver a los datos de ejemplo</button></div></div>
+ <div id="telP">${telefono()}</div></div>`;
+}
+function telefono(){return `<div class="tel"><div class="pant"><div class="tc"><div><small>Así lo ve el socio</small><b>¡A darle!</b></div><img src="logo.png" alt=""></div>${credencial(D.socios.find(s=>estadoDe(s)=='activo'))}<div class="tarj"></div><div class="nav2"></div></div></div>`}
+function pronto(){
+ const L={msj:['Mensajes','Chat entre cada socio y el gimnasio, para consultas, turnos o avisos personales.'],tienda:['Tienda','Los productos del gimnasio (suplementos, ropa, bebidas) para que el socio los vea y los pida desde la app.'],grupo:['Grupo','Un muro donde el profe publica rutinas, desafíos o novedades y los socios comentan.']};
+ return `<div class="cab"><div><h1>Lo que viene</h1><p>Ideas para las próximas versiones del panel y de la app.</p></div></div>
+ <div class="pronto-g">${PRONTO.map(([k])=>`<div class="card pr" style="${k==sec?'border-color:var(--marca)':''}"><span class="et">PRÓXIMAMENTE</span><div class="ic">${svg(k)}</div><b>${L[k][0]}</b><p>${L[k][1]}</p></div>`).join('')}</div>`;
+}
+aplicarMarca();nav();pintar();
+</script>
+</body></html>

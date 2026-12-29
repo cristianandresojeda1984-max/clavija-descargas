@@ -1,7 +1,7 @@
 {
-  "versionCode": 6,
-  "versionName": "1.5",
-  "apk": "https://raw.githubusercontent.com/cristianandresojeda1984-max/clavija-descargas/main/rutina-gim/public/rutina-gim-1.5.apk",
-  "sha256": "ead9a4080bf74ae017a494e4dc8b775a49a84fee7d850518347c31766aadfcbd",
-  "novedades": "Al abrir la app aparece el logo de S Gym a pantalla completa y después se acomoda en el rincón de arriba. Tocando ese logo ves tu credencial de socio con tu estado en el gimnasio."
+  "versionCode": 7,
+  "versionName": "1.6",
+  "apk": "https://raw.githubusercontent.com/cristianandresojeda1984-max/clavija-descargas/main/rutina-gim/public/rutina-gim-1.6.apk",
+  "sha256": "3fa3ae9c471febbbdcc844e2acb71d8da05a075f8436d4e43c7c91e273e89889",
+  "novedades": "El logo de S Gym ahora también está en Yo (con tu estado de socio) y al terminar cada entreno."
 }
