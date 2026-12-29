@@ -1,7 +1,7 @@
 {
-  "versionCode": 5,
-  "versionName": "1.4",
-  "apk": "https://raw.githubusercontent.com/cristianandresojeda1984-max/clavija-descargas/main/rutina-gim/public/rutina-gim-1.4.apk",
-  "sha256": "996bab0894e6b4e1b18aaddd90d253e19feb114ab3c942aebfc79dd2497653c7",
-  "novedades": "Ejercicios con muñeco 3D animado, en versión hombre o mujer y con el color de pelo que elijas (Yo > Muñeco de los ejercicios). El reloj del descanso ahora ocupa la mitad de la pantalla. Logo y colores de S Gym."
+  "versionCode": 6,
+  "versionName": "1.5",
+  "apk": "https://raw.githubusercontent.com/cristianandresojeda1984-max/clavija-descargas/main/rutina-gim/public/rutina-gim-1.5.apk",
+  "sha256": "ead9a4080bf74ae017a494e4dc8b775a49a84fee7d850518347c31766aadfcbd",
+  "novedades": "Al abrir la app aparece el logo de S Gym a pantalla completa y después se acomoda en el rincón de arriba. Tocando ese logo ves tu credencial de socio con tu estado en el gimnasio."
 }
