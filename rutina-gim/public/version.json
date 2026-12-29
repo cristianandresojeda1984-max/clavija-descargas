@@ -1,7 +1,7 @@
 {
-  "versionCode": 7,
-  "versionName": "1.6",
-  "apk": "https://raw.githubusercontent.com/cristianandresojeda1984-max/clavija-descargas/main/rutina-gim/public/rutina-gim-1.6.apk",
-  "sha256": "5a54d150782459c9493fd59d1ca6933486415d808292cb3ea3f8eb5fdd8f5921",
+  "versionCode": 8,
+  "versionName": "1.7",
+  "apk": "https://raw.githubusercontent.com/cristianandresojeda1984-max/clavija-descargas/main/rutina-gim/public/rutina-gim-1.7.apk",
+  "sha256": "e1c1c24d3925de472ac4a63a5cb2f5f531e68678ea71719141076c4878982b6f",
   "novedades": "Ahora con el nombre y el logo de Sinergia Gym: en Yo (con tu estado de socio), al terminar cada entreno y en la página de descarga."
 }
