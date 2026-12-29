@@ -145,12 +145,12 @@ textarea.campo{min-height:110px;resize:vertical}
 <body>
 <div class="app">
 <aside>
-  <div class="marca"><img src="logo.png" alt=""><div><b id="nomGym">S Gym</b><span>Panel del gimnasio</span></div></div>
+  <div class="marca"><img src="logo.png" alt=""><div><b id="nomGym">Sinergia Gym</b><span>Panel del gimnasio</span></div></div>
   <div id="navLat"></div>
   <div class="pie">Rutina Gim · panel de demostración<br>Desarrollado por Cristian Ojeda</div>
 </aside>
 <div>
-  <div class="solo-cel barra-cel"><img src="logo.png" alt=""><b id="nomGymCel">S Gym</b><span class="gris" style="font-size:13px;margin-left:auto">Panel</span></div>
+  <div class="solo-cel barra-cel"><img src="logo.png" alt=""><b id="nomGymCel">Sinergia Gym</b><span class="gris" style="font-size:13px;margin-left:auto">Panel</span></div>
   <main id="vista"></main>
 </div>
 </div>
@@ -190,11 +190,11 @@ function demo(){
  ['Julieta Ortiz','inicio',22,2],['Pablo Morales','fuerza',1,1],['Carla Domínguez','mujer',16,0],['Hernán Silva','mayores',8,5],['Rocío Navarro','cardio',25,3]];
  const socios=s.map((x,i)=>({id:i+1,n:x[0],plan:x[1],vence:dia(x[2]),visita:dia(-x[3]),susp:false}));
  socios[18].susp=true;
- return {gym:'S Gym',color:'#F1E230',socios,avisos:[{t:'Feriado del 1° de enero',x:'El gimnasio va a estar cerrado el jueves 1°. El viernes 2 abrimos en el horario de siempre.',f:dia(-1)}],plantillaSel:{}};
+ return {gym:'Sinergia Gym',color:'#F1E230',socios,avisos:[{t:'Feriado del 1° de enero',x:'El gimnasio va a estar cerrado el jueves 1°. El viernes 2 abrimos en el horario de siempre.',f:dia(-1)}],plantillaSel:{}};
 }
-let D;try{D=JSON.parse(localStorage.getItem('panelGym'))}catch(e){}
+let D;try{D=JSON.parse(localStorage.getItem('panelSinergia'))}catch(e){}
 if(!D||!D.socios)D=demo();
-const guardar=()=>localStorage.setItem('panelGym',JSON.stringify(D));
+const guardar=()=>localStorage.setItem('panelSinergia',JSON.stringify(D));
 function estadoDe(s){if(s.susp)return'susp';const d=(new Date(s.vence+'T12:00')-HOY)/864e5;return d<0?'vencido':d<=5?'vence':'activo'}
 const fecha=(iso)=>new Date(iso+'T12:00').toLocaleDateString('es-AR',{day:'numeric',month:'short'}).replace('.','');
 function relVisita(iso){const d=Math.round((HOY-new Date(iso+'T12:00'))/864e5);return d<=0?'Hoy':d==1?'Ayer':`Hace ${d} días`}
@@ -283,7 +283,7 @@ function marca(){
  <label class="l" style="margin-top:0">Nombre</label><input class="campo" value="${esc(D.gym)}" oninput="D.gym=this.value||'Mi gimnasio';guardar();aplicarMarca();document.getElementById('telP').innerHTML=telefono()">
  <label class="l">Color</label><div class="colores">${COLORES.map(c=>`<button class="col ${c==D.color?'on':''}" style="background:${c}" onclick="D.color='${c}';guardar();aplicarMarca();pintar()" aria-label="Color ${c}"></button>`).join('')}</div>
  <label class="l">Logo</label><div style="display:flex;align-items:center;gap:14px"><img src="logo.png" alt="" style="width:72px;height:72px;border-radius:18px"><span class="gris">Va en el ícono de la app, en la presentación al abrirla, en el rincón de cada pantalla y en la credencial del socio.</span></div>
- <div style="margin-top:22px"><button class="btn sec chico" onclick="if(confirm('¿Volver a los datos de ejemplo?')){localStorage.removeItem('panelGym');D=demo();aplicarMarca();nav();pintar();toast('Datos de ejemplo restablecidos')}">Volver a los datos de ejemplo</button></div></div>
+ <div style="margin-top:22px"><button class="btn sec chico" onclick="if(confirm('¿Volver a los datos de ejemplo?')){localStorage.removeItem('panelSinergia');D=demo();aplicarMarca();nav();pintar();toast('Datos de ejemplo restablecidos')}">Volver a los datos de ejemplo</button></div></div>
  <div id="telP">${telefono()}</div></div>`;
 }
 function telefono(){return `<div class="tel"><div class="pant"><div class="tc"><div><small>Así lo ve el socio</small><b>¡A darle!</b></div><img src="logo.png" alt=""></div>${credencial(D.socios.find(s=>estadoDe(s)=='activo'))}<div class="tarj"></div><div class="nav2"></div></div></div>`}
