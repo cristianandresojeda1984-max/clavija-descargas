@@ -1,7 +1,7 @@
 {
-  "versionCode": 3,
-  "versionName": "1.2",
-  "apk": "https://raw.githubusercontent.com/cristianandresojeda1984-max/clavija-descargas/main/rutina-gim/public/rutina-gim-1.2.apk",
-  "sha256": "a5aa80d92ba4cd896988ae754daa04f9c90d9b0cc0b85542b1d75456533c6247",
-  "novedades": "Cada día de la rutina tiene un interruptor \"Este día entreno\": apagado es descanso y no deja cargar ejercicios. Colores a elección en Yo > Colores."
+  "versionCode": 4,
+  "versionName": "1.3",
+  "apk": "https://raw.githubusercontent.com/cristianandresojeda1984-max/clavija-descargas/main/rutina-gim/public/rutina-gim-1.3.apk",
+  "sha256": "6c3f9ed927a9469905497ef57b50d9150f4167f91b7779e97fd762acc6409709",
+  "novedades": "Cada ejercicio trae un dibujo animado y una explicación de cómo se hace (tocá el dibujo). El reloj del descanso ahora es grande."
 }
