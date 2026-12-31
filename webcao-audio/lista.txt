@@ -1,0 +1,11 @@
+Audios de webcao — generados en Google AI Studio el 31/12/2026.
+Orden por hora de generacion: clavija, oime, rutina-gim, chessmate, vidachat, omnia.
+
+nombre original                        | nombre nuevo       |       tamano | duracion
+-------------------------------------------------------------------------------------------
+Generated Audio December 31, 2026 - 8_09PM.wav | 01-clavija.wav     |     1.74 MB | 0:37.96 (37.96 s)
+Generated Audio December 31, 2026 - 8_10PM.wav | 02-oime.wav        |     1.72 MB | 0:37.54 (37.54 s)
+Generated Audio December 31, 2026 - 8_11PM.wav | 03-rutina-gim.wav  |     1.51 MB | 0:33.02 (33.02 s)
+Generated Audio December 31, 2026 - 8_11PM (1).wav | 04-chessmate.wav   |     1.15 MB | 0:25.10 (25.10 s)
+Generated Audio December 31, 2026 - 8_12PM.wav | 05-vidachat.wav    |     0.62 MB | 0:13.47 (13.47 s)
+Generated Audio December 31, 2026 - 8_13PM.wav | 06-omnia.wav       |     0.87 MB | 0:19.05 (19.05 s)
