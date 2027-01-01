@@ -9,3 +9,4 @@ Generated Audio December 31, 2026 - 8_11PM.wav | 03-rutina-gim.wav  |     1.51 M
 Generated Audio December 31, 2026 - 8_11PM (1).wav | 04-chessmate.wav   |     1.15 MB | 0:25.10 (25.10 s)
 Generated Audio December 31, 2026 - 8_12PM.wav | 05-vidachat.wav    |     0.62 MB | 0:13.47 (13.47 s)
 Generated Audio December 31, 2026 - 8_13PM.wav | 06-omnia.wav       |     0.87 MB | 0:19.05 (19.05 s)
+Generated Audio December 31, 2026 - 11_22PM.wav | 06-omnia-v2.wav    |     0.88 MB | 0:19.29 (19.29 s)   (regrabacion de OmnIA; reemplaza a 06-omnia.wav)
