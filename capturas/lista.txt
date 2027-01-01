@@ -1,0 +1,44 @@
+Capturas para webcao.
+Tomadas con Edge headless (CDP), viewport móvil 412x915, deviceScaleFactor 2,
+emulación táctil. Formato PNG (824x1830 px reales).
+
+====================================================================
+chessmate/   (app web local: http://127.0.0.1:8974/demo/web/index.html)
+====================================================================
+01-inicio.png                 Pantalla de inicio (bienvenida): logo, progreso/racha y
+                              "¿Qué quieres hacer?" con Nueva partida / Cargar PGN.
+02-partida-motor-jugadas.png  Partida contra el motor con 6 jugadas de cada lado
+                              (1.e4 2.Cf3 3.Ac4 4.Cc3 5.d3 6.h3), tablero entero a la
+                              vista, barra de evaluación y tira de jugadas.
+03-aprender-profesor.png      Menú > Aprender: el Profesor Raskolnikov ("¿qué te gustaría
+                              aprender hoy?") y los botones Jugar con el Modo Aprendiz /
+                              Revisar una partida mía / Ejercicio: corona el peón.
+04-modo-aprendiz-aviso.png    Modo Aprendiz en juego: el Profesor frena un error
+                              ("Pieza colgada": el rival podría capturar en h7) con flecha
+                              a la jugada segura y botones Jugar de todas formas / Elegir
+                              otra jugada.
+05-cargar-pgn-opera-revision.png  PGN cargado para revisión: Partida de la Ópera (Morphy,
+                              1858). Tarjeta "Jaque mate — ¿Revisión de partida?".
+06-ejercicio-corona-peon.png  Ejercicio "Corona el peón": rey y peón blancos contra el
+                              rey negro del motor.
+07-menu-partida.png           Menú > Partida: modo (libre / contra el motor), nivel del
+                              motor, Estado y Jugadas.
+08-menu-ajustes.png           Menú > Ajustes (Preferencias): Modo Aprendiz/Profesional,
+                              color del tablero, magnificar pieza y animaciones.
+09-opera-jugada-01.png … 20-opera-jugada-12.png
+                              Partida de la Ópera avanzando jugada a jugada (12 cuadros,
+                              desde la posición inicial en adelante). Numeradas en orden.
+
+(No hay una sección/pantalla de "aperturas" propia en el demo web: el nombre de la
+apertura reconocida aparece dentro de la partida, en la tarjeta de Estado del menú.)
+
+====================================================================
+vidachat/    (https://vidachat.com.ar — sólo mirar, sin entrar a ningún chat)
+====================================================================
+01-portada.png      Portada de VidaChat.
+02-scroll.png       La portada bajando (accesos: Chat al azar, El Living, Botella; video).
+03-scroll.png       La portada bajando (El Muro: firmas anónimas).
+04-scroll.png       La portada bajando (más del Muro).
+05-apodo-tema.png   Pantalla donde se elige apodo y tema ("¿Con quién te gustaría
+                    charlar?", órbitas/temas y "Entrás como…") con el aviso "Antes de
+                    entrar". NO se tocó el botón Entrar ni se entró a ningún chat.
