@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<!-- Rutina Gim (versión web). Desarrollado por Cristian Ojeda. -->
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content">
+<title>Rutina Gim</title>
+<meta name="description" content="Rutina Gim: anotá tu rutina del gimnasio, tus series y pesos, y mirá cómo vas progresando. Anda sin internet.">
+<meta name="author" content="Cristian Ojeda">
+<meta name="theme-color" content="#0D1015">
+<meta name="color-scheme" content="dark light">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Rutina Gim">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="format-detection" content="telephone=no">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="192x192" href="img/icono-192.png">
+<link rel="apple-touch-icon" href="img/icono-180.png">
+<link rel="stylesheet" href="app.css?v=1.0">
+<style>
+  /* Mientras carga: el fondo del logo, sin parpadeo blanco. */
+  html, body { background: #0D141E; }
+</style>
+</head>
+<body>
+<div id="app">
+  <div id="franja-estado"></div>
+  <main id="contenido"></main>
+  <nav id="nav" aria-label="Secciones"></nav>
+</div>
+<div id="capas"></div>
+<noscript><p style="color:#fff;padding:24px;font-family:sans-serif">Rutina Gim necesita JavaScript activado.</p></noscript>
+<script type="module" src="js/app.js?v=1.0"></script>
+</body>
+</html>
