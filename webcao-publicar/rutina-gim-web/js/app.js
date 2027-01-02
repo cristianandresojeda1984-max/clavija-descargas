@@ -16,6 +16,7 @@ import { graficoBarras, graficoLinea, barraFina } from './graficos.js';
 import { abrirDiaRutina, abrirEntreno, abrirEjercicio, editarEjercicio, conectar, repsTexto, logo } from './pantallas.js';
 import { Marca, Socio } from './marca.js';
 import { VERSION } from './version.js';
+import { iniciarGimnasio, tarjetaHoy, filasYo, abrirGimnasio, sincronizar } from './gimnasio.js';
 
 const TABS = [['Hoy', 'hoy'], ['Rutina', 'rutina'], ['Historial', 'historial'], ['Progreso', 'progreso'], ['Yo', 'yo']];
 let tab = 0, mesHistorial = 0, alTic = null, insignia = null, presentando = false;
@@ -52,6 +53,9 @@ function vistaHoy() {
   const col = pagina(Datos.nombre ? `¡Hola, ${Datos.nombre}!` : '¡A darle!', Fmt.fechaLarga(ahora));
   const avisoInstalar = tarjetaInstalar();
   if (avisoInstalar) col.appendChild(avisoInstalar);
+  const gim = tarjetaHoy();
+  if (gim) col.appendChild(gim);
+  sincronizar();
 
   // Semana
   const iniSem = inicioSemana(ahora);
@@ -299,6 +303,7 @@ function vistaYo() {
   col.appendChild(h('div.tarjeta.tu-gimnasio.tocable', { onclick: verEstadoSocio }, logo(56, 14),
     h('div.col', null, h('div.etiqueta.gris-marca', null, 'Tu gimnasio'), h('div.gim-nombre', null, Marca.GIMNASIO)),
     h('div.estado-chip', { style: { color: colorEstado, background: alfa(colorEstado, 0x26) } }, Socio.estado)));
+  col.appendChild(h('div.tarjeta.compacta', null, filasYo(() => mostrar(4))));
 
   col.appendChild(h('div.tarjeta.compacta', null,
     fila('Nombre', Datos.nombre || 'Sin cargar', null, () => {
@@ -666,6 +671,7 @@ Datos.alFallarGuardado = (() => { let avisado = false; return () => { if (!avisa
 cargar();
 aplicarTema();
 conectar(() => mostrar(tab));
+iniciarGimnasio(() => { if (tab === 0 || tab === 4) { const y = contenido.scrollTop; mostrar(tab); contenido.scrollTop = y; } });
 try { tab = Math.min(4, Math.max(0, parseInt(sessionStorage.getItem('rg.tab') || '0', 10))); } catch (_) { }
 mostrar(tab);
 setInterval(() => { if (alTic) alTic(); }, 1000);
