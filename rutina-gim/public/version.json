@@ -1,7 +1,7 @@
 {
-  "versionCode": 9,
-  "versionName": "1.8",
-  "apk": "https://raw.githubusercontent.com/cristianandresojeda1984-max/clavija-descargas/main/rutina-gim/public/rutina-gim-1.8.apk",
-  "sha256": "d96bb1268fc2d2122fa11ffe75c13a00724318af583bd59c5647625080ee172d",
-  "novedades": "Al abrir la app ahora te da la bienvenida a Sinergia Gym con tu nombre, y después el logo se acomoda en el rincón."
+  "versionCode": 10,
+  "versionName": "1.9",
+  "apk": "https://raw.githubusercontent.com/cristianandresojeda1984-max/clavija-descargas/main/rutina-gim/public/rutina-gim-1.9.apk",
+  "sha256": "ce4463c15eba79eaadb19d25ee804845846e3ac9a024f2234285862491697de3",
+  "novedades": "Conectá la app con tu gimnasio: recibí la rutina que te mandan, leé el salón, escribile por privado, escuchá sus playlists, pedí en la tienda y marcá asistencia con QR."
 }
